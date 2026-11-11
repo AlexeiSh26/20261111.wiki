@@ -12,5 +12,5 @@
 
 ***
 
-[Ссылка на страницу 2](url)
+[Ссылка на страницу 2](https://github.com/AlexeiSh26/20261111.wiki.git)
 Welcome to the 20261111 wiki!
