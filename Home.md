@@ -4,4 +4,8 @@
 [Это текст ссылки](https://ya.ru)
 
 ![картинка](https://i.pinimg.com/474x/93/0b/5c/930b5c1b34d0b1f4bc1cbdc8ed8c3824.jpg)
+
+* Буллит 1
+* Буллит 2
+
 Welcome to the 20261111 wiki!
