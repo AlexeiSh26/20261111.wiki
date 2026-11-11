@@ -10,6 +10,8 @@
 
 > Цитата
 
+|eto|pervaya|tablitsa|
+
 ***
 
 [Ссылка на страницу 2](https://github.com/AlexeiSh26/20261111/wiki/Flash)
